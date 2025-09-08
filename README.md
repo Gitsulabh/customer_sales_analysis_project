@@ -28,7 +28,7 @@ Getting Started
 
 To replicate or explore this project:
 
-	1.	Dataset: Download the e-commerce dataset from Kaggle (link here if available).
+	1.	Dataset: Download the e-commerce dataset from Kaggle.
 	2.	Data Cleaning: Follow data cleaning steps in Excel as outlined in the data_cleaning_steps.xlsx.
 	3.	Database Setup: Import the cleaned dataset into PostgreSQL (sample schema provided).
 	4.	SQL Analysis: Use provided SQL scripts (queries.sql) to perform data analysis.
